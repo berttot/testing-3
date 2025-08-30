@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="icon" type="images/png" href="../images/website_logo.png">
+    <link rel="stylesheet" href="../bootstrap-5.3.3-dist/bootstrap-5.3.3-dist/css/bootstrap.min.css">
+
+    <style>
+        img{
+            height: 40px;
+            width: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!--Dashboard Start-->
+    <div class="dashboard">
+
+        <!-- Sidebard Start-->
+        <div class="sidebar">
+            <div class="heads"> R E P O R T S
+                <a href="index.html">
+                    <img src="../images/website_logo.png" alt="logo">
+                </a>
+            </div>
+            <ul class="menu">
+                <li>
+                    <a href="index.html" >
+                        <img src="../images/dashboard.png" alt="icon">
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="products.html">
+                        <img src="../images/icons8-products-100.png" alt="icon">
+                        <span>Products</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="accounts.html">
+                        <img src="../images/icons8-account-100.png" alt="icon">
+                        <span>Accounts</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="reports.html" class="active">
+                        <img src="../images/icons8-reports-100.png" alt="icon">
+                        <span>Reports</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="settings.html">
+                        <img src="../images/icons8-settings-100.png" alt="icon">
+                        <span>Settings</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="../login.html">
+                        <img src="../images/icons8-log-out-100.png" alt="icon">
+                        <span>Log Out</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <!-- Sidebard End-->
+
+        <!-- Main Content Start-->
+        <div class="main-content">
+
+            <!-- TopBar Start-->
+            <div class="topbar">
+
+                <div class="search">
+                    <input type="search" placeholder="Search">
+                </div>
+
+                <div class="user-profile">
+                    <span>Elbert Cahanap</span>
+                    <img src="../images/png-transparent-hacker-anonymous-anonymous-hacker-man-hacking-security-computer-dark-identity-spy-thumbnail.png" alt="pic">
+                </div>
+                
+            </div>
+            <!-- TopBar End-->
+
+            <!--Content Start-->
+            <div class="content">
+
+                <div class="report-content">
+
+
+                <div class="container my-5">
+                    <h2 class="text-center mb-4">📊 Reports Dashboard</h2>
+            
+                    <!-- Revenue Summary -->
+                    <div class="row mb-4">
+                        <div class="col-md-4">
+                            <div class="card text-white bg-primary shadow-sm">
+                                <div class="card-body">
+                                    <h5 class="card-title">Total Revenue</h5>
+                                    <p class="card-text fs-4">₱500,000</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card text-white bg-success shadow-sm">
+                                <div class="card-body">
+                                    <h5 class="card-title">Total Sales</h5>
+                                    <p class="card-text fs-4">120 Units</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card text-white bg-warning shadow-sm">
+                                <div class="card-body">
+                                    <h5 class="card-title">Pending Orders</h5>
+                                    <p class="card-text fs-4">10 Orders</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Sales Report Table -->
+                    <div class="card shadow-sm">
+                        <div class="card-header bg-dark text-white">📜 Sales Report</div>
+                        <div class="card-body">
+                            <table class="table table-striped text-center">
+                                <thead class="table-dark">
+                                    <tr>
+                                        <th>Order ID</th>
+                                        <th>Customer</th>
+                                        <th>Product</th>
+                                        <th>Quantity</th>
+                                        <th>Total Price</th>
+                                        <th>Date</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>#1001</td>
+                                        <td>Juan Dela Cruz</td>
+                                        <td>Dell Inspiron</td>
+                                        <td>1</td>
+                                        <td>₱45,000</td>
+                                        <td>Feb 12, 2025</td>
+                                    </tr>
+                                    <tr>
+                                        <td>#1002</td>
+                                        <td>Christian Gallogo</td>
+                                        <td>MacBook Pro</td>
+                                        <td>1</td>
+                                        <td>₱120,000</td>
+                                        <td>Feb 10, 2025</td>
+                                    </tr>
+                                    <tr>
+                                        <td>#1003</td>
+                                        <td>Joenil Makapundag</td>
+                                        <td>Asus ROG</td>
+                                        <td>2</td>
+                                        <td>₱160,000</td>
+                                        <td>Feb 8, 2025</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+            
+                    <!-- Inventory Status -->
+                    <div class="card shadow-sm mt-4">
+                        <div class="card-header bg-dark text-white">📦 Inventory Status</div>
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <p class="mb-1">Dell Inspiron</p>
+                                <div class="progress">
+                                    <div class="progress-bar bg-success" style="width: 75%;">75% In Stock</div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <p class="mb-1">MacBook Pro</p>
+                                <div class="progress">
+                                    <div class="progress-bar bg-warning" style="width: 40%;">40% In Stock</div>
+                                </div>
+                            </div>
+                            <div>
+                                <p class="mb-1">Asus ROG</p>
+                                <div class="progress">
+                                    <div class="progress-bar bg-danger" style="width: 20%;">Low Stock</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Order Status -->
+                    <div class="card shadow-sm mt-4">
+                        <div class="card-header bg-dark text-white">📦 Order Status</div>
+                        <div class="card-body">
+                            <ul class="list-group">
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    Order #1001 - Dell Inspiron
+                                    <span class="badge bg-success">Shipped</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    Order #1002 - MacBook Pro
+                                    <span class="badge bg-warning">Processing</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    Order #1003 - Asus ROG
+                                    <span class="badge bg-danger">Pending</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+            
+                </div>
+
+                </div>
+
+            </div>
+            <!--Content End-->
+
+        </div>
+        <!-- Main Content End-->
+         
+    </div>
+    <!--Dashboard End-->
+
+</body>
+</html>
